@@ -52,7 +52,11 @@ spec:
         tier: frontend
     spec:
       containers:
+<<<<<<< HEAD
       - image: fireflyiii/core:version-6.5.9
+=======
+      - image: fireflyiii/core:version-6.1.21
+>>>>>>> 32ba095 (Bump core and data-importer versions)
         name: firefly-iii
         env:
         - name: APP_ENV
