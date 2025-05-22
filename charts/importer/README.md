@@ -52,7 +52,7 @@ When a release introduces breaking changes, this section outlines the manual act
 | httpRoute.parentRefs | list | `[]` |  |
 | image.pullPolicy | string | `"IfNotPresent"` |  |
 | image.repository | string | `"fireflyiii/data-importer"` |  |
-| image.tag | string | `""` |  |
+| image.tag | string | `"version-1.6.2"` |  |
 | imagePullSecrets | list | `[]` |  |
 | ingress.annotations | object | `{}` |  |
 | ingress.className | string | `""` |  |
