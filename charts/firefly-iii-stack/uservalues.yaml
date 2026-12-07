@@ -1,5 +1,7 @@
 firefly-db:
   # environment variables
+  nodeSelector:
+    kubernetes.io/hostname: rpi4ikoria
   configs:
     POSTGRES_USER: firefly
     PGPASSWORD: wO9wrXo7fESnUsFh
@@ -10,6 +12,8 @@ firefly-db:
     enabled: false
 
 firefly-iii:
+  nodeSelector:
+    kubernetes.io/hostname: rpi4ikoria
   config:
     env:
       DB_HOST: hl-fireflyiii-firefly-db
@@ -19,7 +23,7 @@ firefly-iii:
       DB_USERNAME: firefly
       TZ: US/Eastern
   image:
-    tag: version-6.4.0
+    tag: version-6.7.15
   ingress:
     enabled: true
     hosts:
@@ -28,6 +32,8 @@ firefly-iii:
     existingClaim: hl-fireflyiii-firefly-db-storage-claim
 
 importer:
+  nodeSelector:
+    kubernetes.io/hostname: rpi4ikoria
   fireflyiii:
     url: hl-fireflyiii-firefly-iii
     vanityUrl: "http://firefly.jamjelly.io:80"
@@ -35,7 +41,7 @@ importer:
     env:
       TZ: US/Eastern
   image:
-    tag: version-1.7.10
+    tag: version-2.3.10
   ingress:
     enabled: true
     hosts:
