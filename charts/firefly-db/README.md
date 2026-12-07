@@ -32,11 +32,11 @@ storage:
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | backup.destination | string | `"pvc"` |  |
+| backup.enabled | bool | `true` |  |
 | backup.pvc.accessModes | string | `"ReadWriteOnce"` |  |
 | backup.pvc.class | string | `nil` |  |
 | backup.pvc.dataSize | string | `"1Gi"` |  |
 | backup.pvc.existingClaim | string | `""` | Use an existing PersistentVolumeClaim, overrides values above |
-| backupSchedule | string | `"0 3 * * *"` |  |
 | configs.BACKUP_ENABLED | bool | `true` |  |
 | configs.BACKUP_URL | string | `""` |  |
 | configs.DBHOST | string | `""` |  |

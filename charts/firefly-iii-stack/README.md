@@ -96,7 +96,7 @@ For every dependency, replace `repository: https://firefly-iii.github.io/kuberne
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| firefly-db.backup.schedule | string | `"0 3 * * *"` |  |
+| firefly-db.backupSchedule | string | `"0 3 * * *"` |  |
 | firefly-db.configs.BACKUP_URL | string | `""` |  |
 | firefly-db.configs.DBHOST | string | `""` |  |
 | firefly-db.configs.DBNAME | string | `"firefly"` |  |
@@ -106,12 +106,6 @@ For every dependency, replace `repository: https://firefly-iii.github.io/kuberne
 | firefly-db.configs.RESTORE_URL | string | `""` |  |
 | firefly-db.configs.TZ | string | `"Europe/Berlin"` |  |
 | firefly-db.enabled | bool | `true` |  |
-| firefly-db.image.pullPolicy | string | `"IfNotPresent"` |  |
-| firefly-db.image.repository | string | `"postgres"` |  |
-| firefly-db.image.tag | string | `"10-alpine"` |  |
-| firefly-db.storage.accessModes | string | `nil` |  |
-| firefly-db.storage.class | string | `nil` |  |
-| firefly-db.storage.dataSize | string | `"1Gi"` |  |
 | firefly-iii.config.env.DB_HOST | string | `""` |  |
 | firefly-iii.config.env.DEFAULT_LANGUAGE | string | `"en_US"` |  |
 | firefly-iii.config.env.DEFAULT_LOCALE | string | `"equal"` |  |
