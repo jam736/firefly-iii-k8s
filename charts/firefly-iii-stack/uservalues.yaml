@@ -3,6 +3,8 @@ firefly-db:
   nodeSelector:
     kubernetes.io/hostname: rpi4ikoria
   configs:
+    RESTORE_ENABLED: false
+    BACKUP_ENABLED: false
     POSTGRES_USER: firefly
     PGPASSWORD: wO9wrXo7fESnUsFh
     TZ: US/Eastern
