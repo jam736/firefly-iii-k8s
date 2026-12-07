@@ -6,7 +6,7 @@ Installs Firefly III stack (db, app, importer)
 **Homepage:** <https://github.com/firefly-iii/kubernetes>
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | morremeyer | <firefly-iii@mor.re> |  |
 ## Source Code

@@ -6,7 +6,7 @@ Installs Firefly III
 **Homepage:** <https://www.firefly-iii.org/>
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | morremeyer | <firefly-iii@mor.re> |  |
 ## Source Code
